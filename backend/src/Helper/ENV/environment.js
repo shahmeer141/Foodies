@@ -8,7 +8,7 @@ const PORT = 4000;
 const BASE_URL_FOR_API = `http://localhost:${PORT}`
 
 // db string
-const foodiesInLocalMachine = "mongodb://localhost:27017/foodies";
+const foodiesInLocalMachine = "Your MongoDB Url";
 
 const DB_STRING = foodiesInLocalMachine;
 
@@ -32,8 +32,8 @@ const ENV = {
 
   // GMAIL SMTPs
   MAIL_SERVICE: "gmail",
-  MAIL_USERNAME: "hamzadev981@gmail.com",
-  MAIL_PASSWORD: "eqxlytzzcdocxdtw",
+  MAIL_USERNAME: "yourusername@gmail.com",
+  MAIL_PASSWORD: "your password",
 
   // JWT Authentication Secret
   TOKEN_SECRET: `JG84HG84HG98HGIRHG985HGHFG9HKHG98YKJG984JKHIGH98HKGLLABCDEFGHI1JKL2MNO73PQR84TU95V0WX6YZ`,
