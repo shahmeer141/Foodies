@@ -1,0 +1,29 @@
+.dashboard-heading {
+    color: #697882;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.card-title {
+    color: #8877a9;
+    margin: 0 0 2px 0;
+    padding: 0;
+    font-size: 30px;
+    font-weight: 400;
+}
+
+.card-icon {
+    padding-right: 0px;
+    color: #cbd4e0;
+    font-size: 26px;
+}
+
+.card-text {
+    color: #337ab7;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.card-text:hover {
+    color: #000;
+}

@@ -1,0 +1,169 @@
+.profile-save-btn {
+  height: 40px;
+}
+
+.res-profile-location-header {
+  position: relative;
+}
+
+.res-profile-location-icon {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  font-size: 24px;
+  color: rgb(146, 146, 146);
+}
+
+/* Old Styling */
+
+.main-profile-container {
+  margin-bottom: 300px;
+}
+
+.all-margin {
+  margin: 8px;
+}
+
+@media only screen and (max-width: 600px) {
+  .all-margin {
+    margin: 0px;
+  }
+}
+
+/* ......Header.... */
+
+.location-head {
+  position: relative;
+}
+
+.location-icon2 {
+  position: absolute;
+  top: 40%;
+  right: 16px;
+  font-size: 30px;
+  color: rgb(146, 146, 146);
+}
+
+.profile-name {
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.profile-button {
+  width: 100%;
+  padding: 12px 28px;
+  font-size: 16px;
+}
+
+/* .....profile-information... */
+
+.profile-sub-heading {
+  font-size: 18px;
+  font-weight: 500;
+  color: #080808;
+  margin-bottom: 18px;
+}
+
+.profile-sub-txt {
+  color: #474747;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 25px;
+  overflow-x: auto;
+}
+
+.image-icon {
+  margin-right: 9px;
+}
+
+.info-data {
+  padding-left: 30px;
+}
+
+/* ......Timetable..... */
+
+.time-title {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #080808;
+}
+
+.table-title {
+  font-weight: 500;
+  font-size: 18px;
+  color: #080808;
+}
+
+.table-data {
+  color: #474747;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media only screen and (max-width: 600px) {
+  .table-title {
+    font-size: 8px;
+  }
+  .table-data {
+    font-size: 10px;
+  }
+}
+
+/* ........Characteristics..... */
+
+.char-heading {
+  font-weight: 600;
+  padding-left: 25px;
+  font-size: 18px;
+  color: #080808;
+  margin-bottom: 20px;
+}
+
+.check-circle-icon {
+  margin-right: 6px;
+  font-size: 16px;
+  color: #6ac259;
+}
+
+.char-sub-heading {
+  padding-left: 25px;
+  font-size: 14px;
+  color: #474747;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.char-title {
+  font-size: 20px;
+  font-weight: 500;
+  color: #080808;
+  margin-bottom: 20px;
+}
+
+/* ......Edit Form..... */
+
+.edit-profile-title {
+  font-size: 22px;
+  color: #080808;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+}
+
+.label-name {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  padding-left: 5px;
+  color: #181818;
+}
+
+.error {
+  color: #ff6347;
+}
+
+.custom-input {
+  height: 45px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}

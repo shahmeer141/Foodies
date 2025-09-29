@@ -1,0 +1,151 @@
+/************************************** Landing Page ***************************************/
+
+.landing-head-container {
+    padding: 0;
+    height: 600px;
+    box-sizing: border-box;
+}
+
+.landing-row {
+    height: 100%;
+}
+
+.landing-heading {
+    font-size: 42px;
+    font-family: "Museo", cursive;
+    font-weight: bold;
+}
+
+.left-header-img {
+    height: 100%;
+}
+
+.left-img {
+    height: 100%;
+    width: 62%;
+}
+
+.landing-sub-text {
+    color: #525252;
+    font-weight: normal;
+    font-size: 14px;
+    font-family: "Museo", cursive;
+}
+
+.landing-search-container {
+    background-color: white;
+    height: 60px;
+    border-radius: 4px;
+    box-shadow: 0px 9px 20px 1px rgba(0, 0, 0, 0.2);
+}
+
+.landing-search-field {
+    border: none;
+    outline: none;
+    background-color: white;
+    padding: 0;
+    margin: 0;
+    font-size: inherit;
+    font-family: inherit;
+    color: gray;
+    width: 97%;
+    height: 95%;
+}
+
+.landing-search-field::placeholder {
+    color: rgb(171, 171, 171);
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.search-button-container {
+    width: 98%;
+    height: 94%;
+}
+
+.search-button {
+    text-transform: uppercase !important;
+}
+
+.landing-location-field-icon {
+    position: absolute;
+    margin-left: 1rem;
+}
+
+.landing-search-field {
+    position: relative;
+    padding-left: 3rem;
+}
+
+.pac-container,
+.pac-item {
+    font-family: "Montserrat", sans-serif !important;
+}
+.landing-right-burger {
+    width: 200px;
+    height: 186px;
+    position: absolute;
+    bottom: -30px;
+    z-index: 9999;
+}
+.landing-form-wrapper {
+    display: flex;
+    width: 100%;
+    height: 100%;
+} 
+
+@media screen and (max-width: 1000px) {
+    .landing-form-wrapper {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .landing-form-wrapper > .col-6,
+    .landing-form-wrapper > .col-md-6,
+    .landing-form-wrapper > .col-lg-5,
+    .landing-form-wrapper > .col-sm-7,
+    .landing-form-wrapper > .col-xs-8 {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    .landing-search-container {
+        height: auto;
+        padding: 10px;
+    }
+
+    .search-button-container {
+        width: 100%;
+    }   
+
+    .search-button {
+        width: 100% !important;
+        font-size: 10px;
+        height: 45px;
+    }
+
+    .landing-search-field {
+        font-size: 14px;
+        height: 45px;
+    }
+     .landing-search-field::placeholder {
+        color: rgb(171, 171, 171);
+        font-weight: 600;
+        font-size: 12px;
+    
+    }
+      .landing-right-burger {
+        width: 160px;
+        height: 146px;
+        position: absolute;
+        bottom: -30px;
+        z-index: 9999;
+    }
+}
+@media screen and (max-width: 380px){
+     .landing-search-field::placeholder {
+        color: rgb(171, 171, 171);
+        font-weight: 600;
+        font-size: 10px;
+        
+    }
+}

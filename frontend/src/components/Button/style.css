@@ -1,0 +1,51 @@
+.inset-button {
+  width: 100% ;
+  height: 100% !important;
+  background: linear-gradient(
+    90deg,
+    rgba(248, 104, 67, 1) 0%,
+    rgba(227, 62, 56, 1) 100%
+  );
+  color: #ffffff;
+  line-height: normal;
+  display: inline-block;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  transition-duration: 0.4s;
+  font-weight: 500;
+  
+}
+.signup-button{
+    height: 100% !important;
+}
+.inset-button
+{
+  @-moz-document url-prefix() {
+  }
+}
+.login-button{
+  @-moz-document url-prefix() {
+    height: auto !important;
+  }
+}
+.inset-button:disabled {
+  color: #ffffff !important;
+}
+.inset-button:hover {
+  box-shadow: inset 0 0 10px 30px #1a1919;
+  color: #ffffff !important;
+}
+.theme-button:hover::before {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(2);
+}
+.theme-button:hover {
+  color: white !important;
+}
+
+.normal-bootstrap-btn {
+  width: max-content;
+  height: max-content;
+  padding: 10px 20px;
+}

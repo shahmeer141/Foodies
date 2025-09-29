@@ -1,0 +1,43 @@
+.already {
+    padding-bottom: 250px;
+}
+
+.login-card {
+    border-radius: 6px;
+}
+
+.login-title {
+    font-size: 26px;
+    color: #181818;
+}
+
+.form-label {
+    margin: 0;
+}
+
+.login-label {
+    font-size: 13px;
+    margin-left: 13px;
+    font-weight: 600;
+    color: rgb(60, 60, 60);
+}
+
+.forget-password {
+    text-decoration: none;
+    font-size: 14px;
+    color: #181818;
+}
+
+.forget-password:hover {
+    color: #777373;
+}
+
+.stay-sign {
+    max-width: max-content;
+    font-size: 15px;
+}
+.required {
+    font-weight: 600;
+    color: red;
+    font-size: 16px;
+}

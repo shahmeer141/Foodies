@@ -1,0 +1,69 @@
+.purple-table-btn {
+    border: none;
+    background-color: blue;
+}
+
+.purple-table-btn:hover {
+    border: none;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26);
+    background-color: blue;
+}
+.admin-dropdown-btn-active {
+    background-color: #4caf50 !important;
+    color: white !important;
+    border: none !important;
+}
+.admin-dropdown-btn-inactive {
+    background-color: #a5b3a5 !important;
+    color: white !important;
+    border: none !important;
+}
+.option-btn-main {
+    gap: 5px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.image-input-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+.image-icon-menu {
+    color: rgb(129, 140, 140);
+    font-size: 60px;
+}
+
+.file-btn {
+    background: #E5E5E5;
+    padding: 5px;
+    border: 1px solid rgb(182, 174, 174);
+    display: flex;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.file-btn:hover {
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.18);
+}
+
+.input-btn {
+    position: absolute;
+    opacity: 0;
+    right: 0;
+    top: 0;
+}
+
+.acc-type-level {
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    margin-top: 5px;
+    display: block;
+    padding-left: 13px;
+    color: #181818;
+}

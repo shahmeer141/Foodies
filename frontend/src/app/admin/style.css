@@ -1,0 +1,167 @@
+.admin-main {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.admin-dropdown-btn-active {
+    /* green color */
+    background-color: #4caf50 !important;
+    color: white !important;
+    border: none !important;
+}
+
+.progress {
+    border-radius: 0px;
+    height: 5px;
+}
+
+.progress-bar {
+    /* background-color: linear-gradient( 90deg, rgba(248, 104, 67, 1) 0%, rgba(227, 62, 56, 1) 100% )  !important; */
+    border-radius: 4px;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+}
+
+
+/* ******* Admin Purple Button Color ********* */
+
+.purple-table-btn {
+    border: none;
+    background-color: /* color for edit */
+    #55aef6
+}
+
+.purple-table-btn:hover {
+    border: none;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26);
+    background-color: #8e5fa2;
+}
+
+.purple-table-btn:active {
+    border: none;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26) !important;
+    background-color: #8546a1 !important;
+}
+
+
+/* ******* Admin Yellow Button Color ********* */
+
+.yellow-admin-btn {
+    border: none;
+    background-color: #f3565d;
+}
+
+.yellow-admin-btn:hover {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26);
+    border: none;
+    background-color: #f63b44;
+}
+
+.yellow-admin-btn:active {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26) !important;
+    border: none !important;
+    background-color: #f63b44 !important;
+}
+
+
+/* ******* Admin Blue Button Color ********* */
+
+.blue-admin-btn {
+    border: none;
+    background-color: blue;
+}
+
+.blue-admin-btn:hover {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26);
+    border: none;
+    background-color: blue;
+}
+
+.blue-admin-btn:active {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26) !important;
+    border: none !important;
+    background-color: rgb(0, 0, 200) !important;
+}
+
+
+/* ******* Admin Red Button Color ********* */
+
+.red-admin-btn {
+    border: none;
+    background-color: #f3565d;
+}
+
+.red-admin-btn:hover {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26);
+    border: none;
+    background-color: #f3565d;
+}
+
+.red-admin-btn:active {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26) !important;
+    border: none !important;
+    background-color: #f63b44 !important;
+}
+
+
+/* ******* Admin Light-Blue Button Color ********* */
+
+.light-blue-admin-btn {
+    border: none;
+    background-color: #89c4f4;
+}
+
+.light-blue-admin-btn:hover {
+    border: none;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26);
+    background-color: #89c4f4;
+}
+
+.light-blue-admin-btn:active {
+    border: none !important;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26) !important;
+    background-color: #55aef6 !important;
+}
+
+
+/* ****** Admin Navy-Blue Button ********** */
+
+.navy-blue-table-btn {
+    background-color: #26a69a;
+    border: none;
+}
+
+.navy-blue-table-btn:hover {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26);
+    background-color: #26a69a;
+    border: none;
+}
+
+.navy-blue-table-btn:active {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26) !important;
+    background-color: #009687 !important;
+    border: none !important;
+}
+
+
+/* ****** Admin Option Button ********* */
+
+.option-btn-main {
+    gap: 5px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.signup-label {
+    font-size: 13px;
+    margin-left: 13px;
+    font-weight: 600;
+    color: rgb(60, 60, 60);
+  }
+
+.admin-spinner{
+    color: #7fb0da;
+}

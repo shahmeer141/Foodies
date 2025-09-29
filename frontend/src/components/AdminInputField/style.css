@@ -1,0 +1,74 @@
+.input-container {
+    min-height: 45px !important;
+    padding-left: 10px !important;
+    height: 100% !important;
+    font-size: 14px !important;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600 !important;
+    border: 2px solid #a3a3a3 !important;
+    background: transparent;
+    color: #181818 !important;
+    width: 100% !important;
+    border-radius: 3px !important;
+}
+
+.input-container:focus {
+    box-shadow: none !important;
+    background-color: transparent;
+    border: 2px solid #26a69a!important;
+}
+
+.input-label {
+    font-size: 14px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+    padding-left: 13px;
+    color: #181818;
+}
+
+.required-span {
+    color: #ff2121 !important;
+}
+
+.custom-form-container {
+    /* margin-bottom: 0.9rem !important; */
+    line-height: 1rem !important;
+    height: 100%;
+}
+
+.error-container {
+    color: #fa1c1c !important;
+    font-size: 14px !important;
+    padding: 2px 0 !important;
+}
+.error-container2 {
+    color: #fa1c1c !important;
+    font-size: 14px !important;
+    padding: 2px 0 !important;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    width: 48px !important;
+    font-size: 38px !important;
+    opacity: 0 !important;
+}
+
+.label {
+    font-size: 13px;
+    margin-left: 13px;
+    font-weight: 600;
+    color: rgb(60, 60, 60);
+}
+
+.required {
+    font-size: 20px;
+    color: red;
+    margin-bottom: -20px;
+}
+
+.custom-form-container .bootstrap-field {
+    background: whitesmoke !important;
+    border: none !important;
+}

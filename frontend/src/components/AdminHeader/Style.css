@@ -1,0 +1,54 @@
+.admin-main-container {
+    width: 100%;
+    /* margin-bottom: 15px; */
+}
+
+.add-button {
+    background: linear-gradient(90deg, #f86843, #e33e38)
+}
+
+.admin-heading {
+    font-family: "Open Sans", sans-serif;
+    color: #697882;
+    font-size: 22px;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+}
+
+.admin-user-list {
+    width: 100%;
+    background: #95A5A6;
+}
+
+.admin-table-heading {
+    color: #ffff;
+    font-size: 18px;
+    padding: 10px;
+    margin-bottom: 0px;
+    display: flex;
+    align-items: center;
+}
+
+@media screen and (max-width: 630px) {
+    .admin-three-btn {
+        display: inline-grid;
+    }
+}
+
+.select-input Select {
+    color: black;
+    border: 1px solid black;
+}
+
+.search-input {
+    line-height: 30px;
+}
+
+.search-input input {
+    border: 1px dotted rgb(4, 5, 4);
+}
+
+.search-input input:hover {
+    border: 1px solid rgb(4, 5, 4) !important;
+}

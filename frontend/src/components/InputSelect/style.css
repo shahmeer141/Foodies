@@ -1,0 +1,15 @@
+.react-select__option:hover{
+    background-color: #ef573f42 !important;
+    cursor: pointer;
+}
+.react-select__option{
+    background-color: transparent !important;
+    color: black !important;
+}
+.react-select__menu-list{
+    background-color: transparent;
+}
+
+.react-select-container{
+    width: 100%;
+}

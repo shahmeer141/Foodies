@@ -1,0 +1,232 @@
+.history-title {
+    font-size: 22px;
+    font-weight: 500;
+    color: #080808;
+}
+
+.search-container {
+    width: 270px;
+    position: relative;
+    height: 45px;
+}
+
+.order-history-calender-icon {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.history-cards-container {
+    max-height: 750px;
+    overflow-y: scroll;
+    width: 96%;
+    margin: 0 auto;
+    padding-bottom: 4rem;
+}
+
+.history-card {
+    min-height: 111px;
+    background-color: #efefef;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    width: 100%;
+}
+
+.card-container {
+    min-height: 111px;
+    width: 98%;
+}
+
+.card-avatar {
+    width: 85px;
+    height: 85px;
+}
+
+.card-name {
+    color: #1a1a1a;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.card-unit {
+    color: #8c8c8c;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.view-detail-btn {
+    font-size: 16px;
+    font-weight: 500;
+    color: #e7473b;
+    transition-duration: 0.2s;
+}
+
+.view-detail-btn:hover {
+    cursor: pointer;
+    color: rgb(251, 50, 0);
+}
+
+.order-id-title {
+    color: #8c8c8c;
+    font-size: 12px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.order-id {
+    color: #1a1a1a;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+/* Custom Chip-Select Fields */
+
+.chip-select-box {
+    appearance: none;
+    position: relative;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    padding: 3px 33px;
+    font-size: 14px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-weight: 500;
+    outline: none;
+    cursor: pointer;
+}
+
+.bg-delivered {
+    background-color: #169510;
+}
+
+.bg-confirmed{
+    background-color: #49d942;
+}
+
+.bg-cancelled {
+    background-color: #e53838;
+}
+
+.bg-pending {
+    background-color: #f7c000;
+}
+
+.bg-approved {
+    background-color: #7ba2e6;
+}
+
+.chip-select-box option {
+    color: white;
+}
+
+.payment-title {
+    color: #666666;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.payment {
+    color: #e7473b;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.detail-container {
+    min-height: 440px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.detail-sub-card {
+    width: 93%;
+    margin: 0 auto;
+}
+
+.sub-card-content-container {
+    min-height: 80px;
+}
+
+.detail-bar {
+    background-color: #f7f7f7;
+    min-height: 80px;
+}
+
+.item-food-pic {
+    width: 70px;
+    height: 60px;
+    object-position: center;
+    object-fit: cover;
+}
+
+.detail-subcard-price {
+    font-weight: 600;
+    color: #333;
+}
+
+.detail-subcard-price span {
+    color: #515050;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.price-receipt-box {
+    max-width: 230px;
+    width: 100%;
+    padding: 10px;
+    border: 1px dashed #ddd;
+}
+
+.sub-detail-title {
+    font-size: 16px;
+    color: #1a1a1a;
+    font-weight: 600;
+}
+
+.sub-detail-content {
+    color: #474747;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 17px;
+    word-break: break-word;
+}
+
+.sub-detail-icon {
+    width: 17px;
+    height: 22px;
+}
+
+.sub-detail-icon-mail {
+    width: 22px;
+    height: 16px;
+}
+
+.sub-detail-icon-calender {
+    width: 27px;
+    height: 20px;
+}
+
+
+/* Scroll Bar */
+
+::-webkit-scrollbar {
+    width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #f86742;
+    border-radius: 8px;
+    width: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background-color: #ff3300;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #d4d4d4;
+    border-radius: 8px;
+    width: 1px !important;
+}

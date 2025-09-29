@@ -1,0 +1,23 @@
+.table-container {
+    min-height: 100%;
+}
+
+.menu-size-sub-haeding {
+    font-size: 12;
+    color: rgb(33, 37, 41);
+}
+
+.menu-size-haeding {
+    font-size: 22px;
+    color: rgb(33, 37, 41);
+}
+
+.menu-table-heading {
+    font-size: 14px;
+    color: rgb(33, 37, 41);
+}
+
+.menu-modal-btn {
+    width: 60%;
+    height: 100%;
+}

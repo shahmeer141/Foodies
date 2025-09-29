@@ -1,0 +1,248 @@
+@font-face {
+  font-family: "CircularStd";
+  src:
+    url("../assets/fonts/CircularStd-Book.otf") format("otf"),
+    url("../assets/fonts/CircularStd-Book.otf") format("otf");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "CircularStd-Book";
+  src:
+    url("../assets/fonts/CircularStd-Book.ttf") format("ttf"),
+    url("../assets/fonts/CircularStd-Book.ttf") format("ttf");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "CircularStd-Book";
+  src:
+    url("../assets/fonts/CircularStd-Book.woff") format("woff"),
+    url("../assets/fonts/CircularStd-Book.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+// Font Museo 700 (bold)
+@font-face {
+  font-family: "Museo";
+  src:
+    url("../assets/fonts/Museo-700.otf") format("otf"),
+    url("../assets/fonts/Museo-700.otf") format("otf");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Museo";
+  src:
+    url("../assets/fonts/Museo-700.ttf") format("ttf"),
+    url("../assets/fonts/Museo-700.ttf") format("ttf");
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Museo";
+  src:
+    url("../assets/fonts/Museo-700.woff") format("woff"),
+    url("../assets/fonts/Museo-700.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+}
+
+//  Font Museo 500 (normal)
+@font-face {
+  font-family: "Museo";
+  src:
+    url("../assets/fonts/Museo500-Regular.otf") format("otf"),
+    url("../assets/fonts/Museo500-Regular.otf") format("otf");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Museo";
+  src:
+    url("../assets/fonts/Museo500-Regular.eot") format("eot"),
+    url("../assets/fonts/Museo500-Regular.eot") format("eot");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Museo";
+  src:
+    url("../assets/fonts/Museo500-Regular.ttf") format("ttf"),
+    url("../assets/fonts/Museo500-Regular.ttf") format("ttf");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Museo";
+  src:
+    url("../assets/fonts/Museo500-Regular.woff") format("woff"),
+    url("../assets/fonts/Museo500-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+//  Font Museo 300 (light)
+@font-face {
+  font-family: "Museo";
+  src:
+    url("../assets/fonts/Museo300-Regular.otf") format("otf"),
+    url("../assets/fonts/Museo300-Regular.otf") format("otf");
+  font-weight: light;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Museo";
+  src:
+    url("../assets/fonts/Museo300-Regular.ttf") format("ttf"),
+    url("../assets/fonts/Museo300-Regular.ttf") format("ttf");
+  font-weight: light;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Museo";
+  src:
+    url("../assets/fonts/Museo300-Regular.woff") format("woff"),
+    url("../assets/fonts/Museo300-Regular.woff") format("woff");
+  font-weight: light;
+  font-style: normal;
+}
+
+$primary: #ea4d3c;
+//  Custom font-style && font-weight classes
+.font-museo-bold {
+  font-weight: bold;
+  font-family: "Museo", sans-serif;
+}
+
+.font-museo-normal {
+  font-weight: normal;
+  font-family: "Museo", sans-serif;
+}
+
+.font-museo-light {
+  font-weight: light;
+  font-family: "Museo", sans-serif;
+}
+
+//  Font Monserrat
+.font-montserrat {
+  font-family: "Montserrat", sans-serif !important;
+}
+
+.btn-primary {
+  background-color: $primary;
+  color: rgb(243, 243, 243);
+}
+
+.btn.btn-primary {
+  color: white;
+}
+
+.btn-primary:hover {
+  color: rgb(255, 255, 255) !important;
+}
+
+.btn-outline-primary {
+  background-color: $primary;
+  color: $primary;
+}
+
+.btn-outline-primary:hover {
+  color: rgb(243, 243, 243) !important;
+}
+
+button {
+  min-width: max-content;
+}
+
+.navbar-toggler-icon {
+  color: $primary;
+  &.collapsed {
+    color: $primary;
+  }
+}
+
+.cursor-hover{
+  cursor: pointer;
+}
+
+.not-found {
+  color: gray;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Montserrat", sans-serif;
+}
+
+.border-6 {
+  border-radius: 10px;
+}
+
+//  Custom Toastify Styling
+.Toastify__progress-bar--info {
+  background-color: rgba(255, 255, 255, 1) !important;
+}
+
+.toast-message {
+  background: linear-gradient(
+    90deg,
+    rgba(248, 104, 67, 0.9) 0%,
+    rgba(227, 62, 56, 0.9) 100%
+  ) !important;
+  color: #ffffff !important;
+  font-size: 1rem;
+  padding: 1rem 0.5rem;
+}
+
+.toast-error {
+  background: linear-gradient(
+    90deg,
+    rgba(248, 104, 67, 1) 0%,
+    rgba(227, 62, 56, 1) 100%
+  ) !important;
+  color: #ffffff !important;
+  font-size: 1rem;
+  padding: 1rem 0.5rem;
+}
+
+.Toastify__progress-bar--error {
+  background-color: rgba(255, 25, 0, 0.8) !important;
+}
+
+.Toastify__close-button {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+.gradient-bg{
+  background: linear-gradient(
+    90deg,
+    rgba(248, 104, 67, 0.9) 0%,
+    rgba(227, 62, 56, 0.9) 100%
+  ) !important;
+}
+
+.text-tiny{
+  font-size: 12px;
+}
+
+.text-capitalize{
+  text-transform: capitalize;
+}
+
+.w-content{
+  width: max-content !important;
+}
+
+$secondary: #ebebeb;
+@import "~bootstrap/scss/bootstrap.scss";

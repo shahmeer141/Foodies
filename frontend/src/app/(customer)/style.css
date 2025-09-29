@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700&family=Noto+Sans:wght@500;600;700&display=swap");
+.customer-main {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.progress {
+  border-radius: 0px;
+  height: 5px;
+}
+
+.progress-bar {
+  border-radius: 4px;
+  border-top-left-radius: 0px;
+  border-bottom-left-radius: 0px;
+}
+
+.field-error {
+  color: #da1010;
+  line-height: normal;
+  font-size: 12px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  margin-top: 3px;
+}

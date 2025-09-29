@@ -1,0 +1,209 @@
+.main-container {
+    min-height: 100vh;
+    height: max-content;
+}
+
+.restaurant-container {
+    min-height: 100vh;
+    height: max-content;
+    width: 100%;
+}
+
+.sidebar-container {
+    border: 1px dashed #ddd;
+    max-width: 96vh;
+    margin-bottom: 3rem;
+}
+
+.right-container {
+    background-color: #f5f2f2;
+    padding-bottom: 3rem;
+}
+
+.links {
+    text-decoration: none;
+}
+
+.sidebar-section {
+    padding-bottom: 3%;
+    margin-right: -2px;
+    display: flex;
+    font-size: 18px;
+    font-family: 'Montserrat', sans-serif;
+    border: 1px solid rgba(128, 128, 128, 0);
+    font-weight: 400;
+    color: #bdbcbc;
+    margin-bottom: 5px;
+    width: 95%;
+}
+
+.sidebar-section:hover {
+    background: #ffffff;
+    border: 1px dashed #ddd;
+    border-right: none;
+    box-sizing: border-box;
+    color: #333;
+}
+
+.sidebar-section:hover::after {
+    color: #333;
+    content: "";
+    width: 5px;
+    background-color: #ffffff;
+    float: right;
+    margin-left: auto;
+    margin-right: -2px;
+}
+
+.sidebar-section.active::after {
+    color: #333;
+    content: "";
+    width: 5px;
+    background-color: #ffffff;
+    float: right;
+    margin-left: auto;
+    margin-right: -2px;
+}
+
+.sidebar-section.active {
+    background: #ffffff;
+    border: 1px dashed #ddd;
+    border-right: none;
+    color: #333;
+}
+
+@media screen and (max-width: 776px) {
+    .sidebar-section {
+        font-size: 10px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .sidebar-section {
+        margin-inline: auto;
+        border: none;
+        display: block;
+        color: #333;
+        border-radius: 50px;
+        background: #ddd;
+        font-size: 12px;
+    }
+    .sidebar-section:hover {
+        background: #ddd;
+        border: none;
+        color: #333;
+    }
+    .sidebar-section:hover::after {
+        color: #333;
+        background: #f15140;
+        width: 5px;
+        margin-left: auto;
+        margin-right: -2px;
+    }
+    .sidebar-section.active::after {
+        border: none;
+        color: #fff;
+        width: 5px;
+        background: #f15140;
+        margin-left: auto;
+        margin-right: -2px;
+    }
+    .sidebar-section.active {
+        border: none;
+        background: #f15140;
+        color: #fff;
+        border-right: none;
+    }
+    .sidebar-container {
+        max-width: max-content;
+        margin: auto;
+        background: #ffffff !important;
+        border: none;
+        min-height: fit-content;
+        padding-bottom: 5rem;
+    }
+}
+
+.avatar-container {
+    /* height: 290px; */
+    border-bottom: 2px solid #cecece;
+    padding-bottom: 2.5rem;
+}
+
+.sidebar-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    /* box-shadow: 0 0 10px rgba(0, 0, 0, 0.2); */
+}
+
+.sidebar-avatar img {
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+}
+
+.edit-icon-container {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 12px;
+    right: 12px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #e7453a;
+    transition-duration: 0.3s;
+}
+
+.edit-icon-container:hover {
+    background-color: #ff4538;
+    cursor: pointer;
+}
+
+.edit-icon {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.upload-file {
+    border-radius: 50%;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0%;
+}
+
+.profile-heading {
+    font-size: 30px;
+    color: #f15140;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.profile-text {
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    color: #3e3e3e;
+}
+
+@media screen and (max-width: 576px) {
+    .image-profile {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+    }
+    .profile-heading {
+        display: flex;
+        justify-content: center;
+        font-size: 28px;
+    }
+    .profile-text {
+        display: flex;
+        justify-content: center;
+        font-size: 14px;
+        color: #3e3e3e;
+    }
+}

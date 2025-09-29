@@ -1,0 +1,177 @@
+.select-wrapper {
+    position: relative;
+}
+
+.custom-select {
+    appearance: none;
+    position: relative;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: transparent;
+    border: 2px solid #ef563f;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 1rem;
+    padding-right: 2.5rem;
+    font-size: 16px;
+    border-radius: 3px;
+    color: #ef563f;
+    /* font-weight: 500; */
+    width: 100%;
+    min-width: max-content;
+    min-height: max-content;
+    outline: none;
+    cursor: pointer;
+}
+
+.custom-select option {
+    color: #ef563f;
+}
+
+.arrow-icon {
+    position: absolute;
+    right: 10px;
+    top: 35%;
+    color: #ef563f;
+    pointer-events: none;
+}
+
+@media screen and (max-width: 992px) {
+    .custom-select {
+        appearance: none;
+        position: relative;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        text-align: center;
+        padding-top: 5px;
+        padding-bottom: 5px;
+        /* padding-left: 0rem; */
+        /* padding-right: 0rem; */
+    }
+}
+
+
+/*  Custom From Select Field */
+
+.custom-form-select {
+    background-color: transparent;
+    border: 2px solid #a3a3a3;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 0.6rem;
+    font-size: 16px;
+    border-radius: 3px;
+    color: #2b2b2b;
+    width: 100%;
+    min-width: max-content;
+    min-height: max-content;
+    outline: none;
+    cursor: pointer;
+}
+
+.custom-form-select:focus {
+    border: 2px solid #ef563f;
+    color: #ef563f;
+}
+
+.custom-select option {
+    color: #ef563f;
+}
+
+.custom-bootstrap-select {
+    background: whitesmoke;
+    border: none;
+    appearance: auto !important;
+    -webkit-appearance: auto !important;
+    -moz-appearance: auto !important;
+}
+
+
+/* Common styles */
+
+.select-wrapper {
+    position: relative;
+}
+
+.arrow-icon {
+    position: absolute;
+    right: 10px;
+    top: 35%;
+    pointer-events: none;
+}
+
+@media screen and (max-width: 992px) {
+    .custom-select {
+        appearance: none;
+        position: relative;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        text-align: center;
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+}
+
+
+/* Red variant styles */
+
+.custom-select-red {
+    appearance: none;
+    position: relative;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: transparent;
+    border: 2px solid #ef563f;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 1rem;
+    padding-right: 2.5rem;
+    font-size: 16px;
+    border-radius: 3px;
+    color: #ef563f;
+    width: 100%;
+    min-width: max-content;
+    min-height: max-content;
+    outline: none;
+    cursor: pointer;
+}
+
+.custom-select-red option {
+    color: #ef563f;
+}
+
+.custom-select-red+.arrow-icon {
+    color: #ef563f;
+}
+
+
+/* Blue variant styles */
+
+.custom-select-blue {
+    appearance: none;
+    position: relative;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: transparent;
+    border: 2px solid #536470;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 1rem;
+    padding-right: 2.5rem;
+    font-size: 16px;
+    border-radius: 3px;
+    color: #536470;
+    width: 100%;
+    min-width: max-content;
+    min-height: max-content;
+    outline: none;
+    cursor: pointer;
+}
+
+.custom-select-blue option {
+    color: #536470;
+}
+
+.custom-select-blue+.arrow-icon {
+    color: #536470;
+}

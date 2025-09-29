@@ -1,0 +1,101 @@
+    .admin-form {
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .content {
+        width: 360px;
+        margin: 0 auto;
+        margin-bottom: 0px;
+        padding: 30px;
+        padding-top: 20px;
+        padding-bottom: 15px;
+        border-radius: 7px;
+    }
+
+    .login-form-container {
+        height: max-content;
+        min-height: max-content;
+    }
+
+
+
+    .mx-0.d-flex.flex-column.align-item-center.login-form-container.row {
+        border: 1px solid #80808045;
+    }
+
+    .login-form {
+        background-color: white;
+        border: black;
+    }
+
+    .login-title {
+        font-family: Montserrat, sans-serif;
+        font-weight: 600;
+        font-size: 20px;
+        text-transform: uppercase;
+    }
+
+    .content-label {
+        width: max-content;
+        color: #fff;
+    }
+
+    .login-btn {
+        display: flex;
+        align-items: center;
+        height: 90%;
+        width: 60%;
+        border: none;
+        color: #FFFFFF;
+        background-color: #3598dc;
+        font-size: 12px;
+        font-weight: 600;
+        text-transform: uppercase;
+        transition: box-shadow 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+        border-radius: 3px;
+    }
+
+    .login-btn:hover {
+        background-color: #2d7db3;
+        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2), 0 3px 6px rgba(0, 0, 0, 0.26);
+    }
+
+    .arrow-icon {
+        margin-left: 3px;
+    }
+
+    .forget-label {
+        margin-top: 50px;
+        color: #eee;
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+
+    .forget-line {
+        font-size: 13px;
+        margin: 0 0 10px;
+        color: #fff;
+    }
+
+
+    .person-icon {
+        color: #ddd7d7;
+        margin-left: 5px;
+    }
+
+    .input-group {
+        border: none;
+    }
+
+    .input-group::placeholder {
+        border: None;
+        color: #cfc9c9;
+    }
+
+    .input-text {
+        padding-left: 8px;
+        background: #FFFFFF;
+        border: none;
+    }

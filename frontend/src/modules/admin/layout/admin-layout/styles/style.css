@@ -1,0 +1,24 @@
+.admin-main-layout {
+  background: #f3f5f9;
+  height: 100vh;
+  min-width: 100vw;
+  /* Admin BAck ground color here */
+}
+
+.sidebar {
+  background-color: #ffffff;
+  height: 86vh;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.admin-content-box {
+  height: 88vh;
+  overflow: auto;
+}
+
+
+.admin-layout-container {
+  /* min-height: 90vh; */
+  flex-grow: 1;
+}

@@ -1,0 +1,68 @@
+    .admin-form {
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .content {
+        width: 360px;
+        margin: 0 auto;
+        margin-bottom: 0px;
+        padding: 30px;
+        padding-top: 20px;
+        padding-bottom: 15px;
+        border-radius: 7px;
+    }
+
+    .login-form-container {
+        height: max-content;
+        min-height: max-content;
+    }
+
+   
+
+    .mx-0.d-flex.flex-column.align-item-center.login-form-container.row {
+        border: 1px solid #80808045;
+    }
+
+    .login-form {
+        background-color: white;
+        border: black;
+    }
+    
+
+    .login-title {
+        font-family: Montserrat, sans-serif;
+        font-weight: 600;
+        font-size: 20px;
+        text-transform: uppercase;
+    }
+
+    .content-label {
+        width: max-content;
+        color: #fff;
+    }
+    .inside-button {
+    width: 100%;       
+    padding: 12px 15px; 
+    font-size: 1rem;   
+}
+@media (max-width: 576px) {
+    .content {
+        width: 100px;
+        padding: 10px;      
+        font-size: 0.5rem;  
+    }
+}
+.adminside{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+.adminside img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+   

@@ -1,0 +1,12 @@
+.change-password-heading {
+    font-family: Montserrat, sans-serif;
+    font-weight: 500;
+    font-size: 22px;
+    color: #080808;
+}
+
+.change-password-button {
+    margin-top: 20px;
+    padding: 2%;
+    border-radius: 5px !important;
+}

@@ -1,0 +1,187 @@
+.main-container {
+    margin: 0;
+    min-height: 100vh;
+    height: max-content;
+}
+
+.restaurant-container {
+    min-height: 100vh;
+    height: max-content;
+    width: 95%;
+}
+
+@media screen and (max-width: 992px) {
+    .restaurant-container {
+        width: 94%;
+    }
+}
+
+.sidebar-container {
+    min-height: 100vh;
+    /* height: 100%; */
+    padding-bottom: 5rem;
+}
+
+.right-container {
+    background-color: #f5f2f2;
+   padding-bottom: 10rem;
+}
+
+.small-wave {
+    position: absolute;
+    bottom: 0;
+    width: 100vw;
+    height: 110px;
+}
+
+
+/*  Side Bar Styling */
+
+.avatar-container {
+    height: 290px;
+    border-bottom: 2px solid #cecece;
+    padding-bottom: 2.5rem;
+}
+
+.sidebar-avatar {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.sidebar-avatar img {
+    border-radius: 50%;
+    width: 100%;
+    height: 100%;
+}
+
+.edit-icon-container {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 12px;
+    right: 12px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #e7453a;
+    transition-duration: 0.3s;
+}
+
+.edit-icon-container:hover {
+    background-color: #ff4538;
+    cursor: pointer;
+}
+
+.edit-icon {
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.upload-file {
+    border-radius: 50%;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0%;
+}
+
+.logo-title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.links {
+    text-decoration: none;
+}
+
+.sidebar-link-text {
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+    color: #181818;
+    transition-duration: 0.2s;
+}
+
+.icon-image {
+    filter: brightness(0);
+    transition-duration: 0.2s;
+}
+.icon-image-icon{
+    transition-duration: 0.2s;
+    color: black;
+    font-size: 18px;
+}
+
+.submenu-link-text{
+    font-size: 15px;
+}
+
+.ps-menu-button:hover .sidebar-link-text {
+    color: #ff4538;
+}
+
+.ps-submenu-expand-icon{
+    transition-duration: 0.2s !important;
+}
+
+.ps-submenu-expand-icon .css-honxw6{
+    width: 10px;
+    height: 10px;
+}
+.ps-submenu-expand-icon .css-jn69v9{
+    width: 10px;
+    height: 10px;
+}
+
+.ps-menu-button:hover .icon-image {
+    filter: brightness(1);
+}
+.ps-menu-button:hover .ps-submenu-expand-icon{
+    color: #ff4538 !important;
+}
+
+.links:hover .sidebar-link-text {
+    color: #ff4538;
+}
+
+.links:hover .icon-image {
+    filter: brightness(1);
+}
+
+.links:hover .icon-image-icon{
+    color: #ff4538;
+}
+
+.active-side-link .sidebar-link-text {
+    color: #ff4538;
+}
+
+.active-side-link .icon-image {
+    filter: brightness(1);
+}
+.active-side-link .icon-image-icon {
+    color: #ff4538;
+}
+.sub-item-container{
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    max-height: max-content;
+    overflow: hidden;
+    transition: max-height 0.8s ease-in-out;
+}
+
+.restaurant-sidebar-container .css-1wvake5{
+    border: none;
+    width: 100%;
+    padding: 0;
+    min-width: 90%;
+}
+.ps-sidebar-container{
+    background-color: white !important;
+}
+.restaurant-sidebar{
+     background-color: white;
+}

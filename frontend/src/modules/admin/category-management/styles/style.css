@@ -1,0 +1,12 @@
+.row-container{
+    background-color: aqua;
+}
+.form-row{
+    background-color: blue;
+}
+.name-row{
+    background-color: red;
+}
+.isactive{
+    background-color: green;
+}

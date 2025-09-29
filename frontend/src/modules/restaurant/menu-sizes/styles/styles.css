@@ -1,0 +1,65 @@
+.image-input-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    background: rgb(242 209 205 / 25%);
+}
+
+.image-icon-menu {
+    color: rgb(129, 140, 140);
+    font-size: 60px;
+}
+
+.file-btn {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.input-btn {
+    position: absolute;
+    opacity: 0;
+    right: 0;
+    top: 0;
+}
+
+.menu-detail-card{
+    background-color: white;
+    border-radius: 8px;
+    padding: 5px;
+    min-height: 200px;
+    height: max-content;
+    width: 98%;
+    margin: 0 auto;
+    margin-top: 1rem;
+}
+
+.menu-size-image{
+    width: 200 !important;
+    height: auto;
+    margin: auto;
+}
+
+.menus-back-link{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.menu-detail-title{
+    font-size: 16px;
+}
+.menu-detail-text{
+    font-size: 16px;
+    color: rgb(96, 96, 96);
+}
+
+@media screen and (max-width:575px) {
+     .menu-detail-pic{
+        width: 200px;
+        height: auto;
+        margin: auto;
+    }
+}

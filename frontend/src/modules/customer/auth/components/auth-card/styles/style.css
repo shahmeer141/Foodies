@@ -1,0 +1,39 @@
+.auth-container {
+    width: 100%;
+    position: relative;
+}
+
+.auth-form {
+    margin-top: 85px;
+    min-height: 400px;
+    height: max-content;
+}
+
+.right-image {
+    width: 248px;
+    height: 400px;
+    position: absolute;
+    right: 0;
+    padding: 0;
+    top: 35px;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.burger-image {
+    position: absolute;
+    bottom: -38px;
+    left: 250px;
+    z-index: 2;
+    height: 200px;
+    width: 250px;
+}
+
+.wave-image {
+    left: 0px;
+    position: absolute;
+    bottom: 0px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}

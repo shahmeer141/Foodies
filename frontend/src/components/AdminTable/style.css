@@ -1,0 +1,82 @@
+.page-item.active .page-link {
+    background-color: #0d6efd !important;
+}
+
+.pagination {
+    margin: 0;
+}
+
+.app-blue {
+    color: #0d6efd !important;
+}
+
+.page-link:focus,
+.page-link {
+    color: #0d6efd;
+    background-color: white;
+}
+
+.total-records {
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+.page-link:focus {
+    z-index: inherit;
+    outline: 0;
+    box-shadow: none;
+}
+
+.input-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+    max-width: 20rem !important;
+    width: 100%;
+}
+
+.input-feild {
+    background: none;
+    outline: initial !important;
+    background: #eeeeee;
+    border-radius: 10px;
+    padding: 0.25rem 0.75rem;
+    line-height: 1.3;
+    color: #212121;
+    height: 42px;
+}
+
+.icon-container {
+    position: absolute;
+    color: #8f8f8f;
+    right: 8px;
+}
+
+.check-box-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.card.card-custom {
+    box-shadow: 0px 0px 30px 0px rgb(82 63 105 / 5%);
+}
+
+.td {
+    padding: 0.75rem !important;
+    font-weight: 300;
+    font-size: 0.97rem;
+    vertical-align: top;
+}
+
+.count-class {
+    font-size: 0.8rem;
+    font-style: italic;
+}
+
+.table-cell {
+    color: #333333;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 600;
+}

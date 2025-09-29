@@ -1,0 +1,38 @@
+.auth-container {
+    width: 100%;
+    position: relative;
+}
+
+.auth-form {
+    margin-top: 85px;
+    min-height: 400px;
+    height: max-content;
+}
+
+.right-image {
+    width: 318px;
+    height: 600px;
+    position: absolute;
+    left: 63%;
+    top: 85px;
+}
+
+.Half-pizza {
+    z-index: 1;
+    position: absolute;
+    bottom: 0;
+    right: 210px;
+    height: 230px;
+    /* width: 540px; */
+}
+
+.wave-image {
+    z-index: 2;
+    left: 0px;
+    position: absolute;
+    bottom: 0px;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    object-position: center;
+}

@@ -1,0 +1,38 @@
+.h1-class {
+  font-size: 1.65rem;
+  padding-bottom: 0;
+  font-family: inherit;
+  font-weight: 400;
+}
+.div-class {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.font-size-sm {
+  font-size: 0.925rem;
+}
+.card-label {
+  font-weight: 500;
+  font-size: 1.275rem;
+  color: #181c32;
+}
+.button-class {
+  background-color: #1a1a27;
+  border-color: #1a1a27;
+  font-size: 14px;
+  color: white;
+  font-weight: 700;
+}
+.icon-span {
+  color: #212121 !important;
+  font-size: 20px;
+  margin-right: 5px;
+  &:hover {
+    cursor: pointer;
+  }
+}
+.link-span {
+  font-size: 20px;
+  text-transform: capitalize;
+}
